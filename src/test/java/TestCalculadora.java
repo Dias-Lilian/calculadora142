@@ -90,7 +90,7 @@ public class TestCalculadora {
 
         //Valida
         assertEquals(resultadoesperado, resultadoAtual);
-        
+        System.out.println("Divisão de " + num1 + " / " + num2 + " = " + resultadoAtual);
     }
 
     @Test 
@@ -103,12 +103,13 @@ public class TestCalculadora {
         int num1 = 7;
         int num2 = 0;
         // Dados de Saída, Resultado Esperado
-        String resultadoesperado = "Não é possível dividir por zero";
+        String resultadoesperado = "Não é possível dividir por zero!";
         
         //Executa
         String resultadoAtual = Main.dividirTry(num1, num2);
 
         //Valida
         assertEquals(resultadoesperado, resultadoAtual);
+        System.out.println("Não é possível dividir por zero!");
     }
 }

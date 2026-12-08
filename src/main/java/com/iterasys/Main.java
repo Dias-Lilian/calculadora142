@@ -41,7 +41,7 @@ public class Main {
            //return num1 / num2;
        }
        else {
-        System.out.println("Não é possível dividir por zero");
+        System.out.println("Não é possível dividir por zero!");
         return 0;
        }
     }
@@ -50,7 +50,7 @@ public class Main {
         try{
            return String.valueOf(num1 / num2);
         } catch (Exception e) {
-        return "Não é possível dividir por zero";
+        return "Não é possível dividir por zero!";
         }
     }
     
